@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-11-28T15:12:08.644Z",
+  "updated_at": "2026-11-28T23:26:32.322Z",
   "is_playing": false,
   "track": {
-    "name": "Hampstead",
+    "name": "Celeste",
     "artists": [
-      "Ariana Grande"
+      "void",
+      "ciaffa"
     ],
-    "album": "eternal sunshine deluxe: brighter days ahead",
-    "image": "https://i.scdn.co/image/ab67616d0000b2735ab3c842fde848df7a4ee6d9",
-    "uri": "spotify:track:4D2DFuqs2PwLiHbcf6CX47"
+    "album": "Celeste",
+    "image": "https://i.scdn.co/image/ab67616d0000b273f3baf49864fd0e89cde75090",
+    "uri": "spotify:track:0nb7xDIXaJe0Atlp48BPAV"
   },
-  "played_at": "2026-11-27T05:33:08.047Z"
+  "played_at": "2026-11-28T20:25:14.476Z"
 }
