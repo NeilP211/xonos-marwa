@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-11-28T23:26:32.233Z",
+  "updated_at": "2026-11-29T06:09:27.847Z",
   "plays": [
-    {
-      "played_at": "2026-07-26T23:13:54.806Z",
-      "name": "Resilience",
-      "artists": [
-        "Pierce The Veil"
-      ],
-      "album": "The Jaws Of Life",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732846907b5152fb7dc38e450a",
-      "uri": "spotify:track:08vqJRf0PuLF1YACmIG3o8",
-      "duration_ms": 220360
-    },
     {
       "played_at": "2026-07-26T23:20:56.522Z",
       "name": "Cemetery Drive",
@@ -22543,6 +22532,19 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273f3baf49864fd0e89cde75090",
       "uri": "spotify:track:0nb7xDIXaJe0Atlp48BPAV",
       "duration_ms": 217617
+    },
+    {
+      "played_at": "2026-11-29T03:25:02.872Z",
+      "name": "Bando",
+      "artists": [
+        "void",
+        "ta2cute",
+        "empireofyu"
+      ],
+      "album": "Bando",
+      "image": "https://i.scdn.co/image/ab67616d0000b27350e4d8d4424add39eb0799f7",
+      "uri": "spotify:track:01u5h4DeZ2NMjyrR9oJtQh",
+      "duration_ms": 180062
     }
   ]
 }

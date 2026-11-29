@@ -1,15 +1,16 @@
 {
-  "updated_at": "2026-11-28T23:26:32.322Z",
+  "updated_at": "2026-11-29T06:09:27.953Z",
   "is_playing": false,
   "track": {
-    "name": "Celeste",
+    "name": "Bando",
     "artists": [
       "void",
-      "ciaffa"
+      "ta2cute",
+      "empireofyu"
     ],
-    "album": "Celeste",
-    "image": "https://i.scdn.co/image/ab67616d0000b273f3baf49864fd0e89cde75090",
-    "uri": "spotify:track:0nb7xDIXaJe0Atlp48BPAV"
+    "album": "Bando",
+    "image": "https://i.scdn.co/image/ab67616d0000b27350e4d8d4424add39eb0799f7",
+    "uri": "spotify:track:01u5h4DeZ2NMjyrR9oJtQh"
   },
-  "played_at": "2026-11-28T20:25:14.476Z"
+  "played_at": "2026-11-29T03:25:02.872Z"
 }
