@@ -1,16 +1,15 @@
 {
-  "updated_at": "2026-11-30T06:50:07.540Z",
+  "updated_at": "2026-11-30T22:04:14.175Z",
   "is_playing": false,
   "track": {
-    "name": "Bando",
+    "name": "South of France",
     "artists": [
-      "void",
-      "ta2cute",
-      "empireofyu"
+      "dentist",
+      "Can U"
     ],
-    "album": "Bando",
-    "image": "https://i.scdn.co/image/ab67616d0000b27350e4d8d4424add39eb0799f7",
-    "uri": "spotify:track:01u5h4DeZ2NMjyrR9oJtQh"
+    "album": "South of France",
+    "image": "https://i.scdn.co/image/ab67616d0000b273183103a878aca9a7415cbaa0",
+    "uri": "spotify:track:2tjp72vSovpAQ936fNYpQ3"
   },
-  "played_at": "2026-11-29T03:25:02.872Z"
+  "played_at": "2026-11-30T21:38:59.222Z"
 }
