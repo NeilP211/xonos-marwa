@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:52:47.706Z",
+  "generated_at": "2026-12-03T17:04:08.317Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -66,6 +66,19 @@
         },
         {
           "rank": 6,
+          "name": "South of France",
+          "artists": [
+            "dentist",
+            "Can U"
+          ],
+          "album": "South of France",
+          "image": "https://i.scdn.co/image/ab67616d0000b273183103a878aca9a7415cbaa0",
+          "uri": "spotify:track:2tjp72vSovpAQ936fNYpQ3",
+          "url": "https://open.spotify.com/track/2tjp72vSovpAQ936fNYpQ3",
+          "duration_ms": 140952
+        },
+        {
+          "rank": 7,
           "name": "Tamally Maak",
           "artists": [
             "Amr Diab"
@@ -77,7 +90,7 @@
           "duration_ms": 269232
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "LAYALINA",
           "artists": [
             "TUL8TE"
@@ -89,7 +102,7 @@
           "duration_ms": 218833
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Tonight (Best You Ever Had) (feat. Ludacris)",
           "artists": [
             "John Legend",
@@ -102,7 +115,7 @@
           "duration_ms": 239453
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Ain't Nobody Else Like You",
           "artists": [
             "Cass Elliot"
@@ -114,7 +127,7 @@
           "duration_ms": 144160
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Deseándote",
           "artists": [
             "Frankie Ruiz"
@@ -126,7 +139,7 @@
           "duration_ms": 281333
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Tiramisu",
           "artists": [
             "Don Toliver"
@@ -138,7 +151,7 @@
           "duration_ms": 138947
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Plein Soleil",
           "artists": [
             "Avenoir"
@@ -150,7 +163,7 @@
           "duration_ms": 205746
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "KALAMANTINA / كلمنتينا",
           "artists": [
             "Saint Levant",
@@ -163,7 +176,7 @@
           "duration_ms": 206872
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "the perfect pair",
           "artists": [
             "beabadoobee"
@@ -175,7 +188,7 @@
           "duration_ms": 177533
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Nineteen Ninety Four",
           "artists": [
             "✝✝✝ (Crosses)"
@@ -187,7 +200,7 @@
           "duration_ms": 257071
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Falling In Love",
           "artists": [
             "Cigarettes After Sex"
@@ -199,7 +212,7 @@
           "duration_ms": 245840
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "DIE TRYING",
           "artists": [
             "PARTYNEXTDOOR",
@@ -213,7 +226,7 @@
           "duration_ms": 195431
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Ray'a",
           "artists": [
             "Amr Diab"
@@ -225,7 +238,7 @@
           "duration_ms": 246110
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "You Know That I Want To",
           "artists": [
             "George Michael"
@@ -237,7 +250,7 @@
           "duration_ms": 276418
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "MASLA7JIYA / مصلحجية",
           "artists": [
             "Saint Levant"
@@ -249,7 +262,7 @@
           "duration_ms": 155000
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Leather Coat",
           "artists": [
             "Don Toliver"
@@ -261,7 +274,7 @@
           "duration_ms": 241440
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "FWU",
           "artists": [
             "Don Toliver",
@@ -272,19 +285,6 @@
           "uri": "spotify:track:1NpHJ96ljWvqdbjlyc9GtT",
           "url": "https://open.spotify.com/track/1NpHJ96ljWvqdbjlyc9GtT",
           "duration_ms": 171000
-        },
-        {
-          "rank": 23,
-          "name": "Garee2a Awy - A COLORS SHOW",
-          "artists": [
-            "TUL8TE",
-            "COLORS"
-          ],
-          "album": "Garee2a Awy - A COLORS SHOW",
-          "image": "https://i.scdn.co/image/ab67616d0000b27373aa5127d0871a45c130ea55",
-          "uri": "spotify:track:4rf1NRUuO9jRXdRSvsYpHC",
-          "url": "https://open.spotify.com/track/4rf1NRUuO9jRXdRSvsYpHC",
-          "duration_ms": 158502
         },
         {
           "rank": 24,
@@ -324,19 +324,6 @@
         },
         {
           "rank": 27,
-          "name": "South of France",
-          "artists": [
-            "dentist",
-            "Can U"
-          ],
-          "album": "South of France",
-          "image": "https://i.scdn.co/image/ab67616d0000b273183103a878aca9a7415cbaa0",
-          "uri": "spotify:track:2tjp72vSovpAQ936fNYpQ3",
-          "url": "https://open.spotify.com/track/2tjp72vSovpAQ936fNYpQ3",
-          "duration_ms": 140952
-        },
-        {
-          "rank": 28,
           "name": "Bando",
           "artists": [
             "void",
@@ -350,7 +337,7 @@
           "duration_ms": 180062
         },
         {
-          "rank": 29,
+          "rank": 28,
           "name": "Celeste",
           "artists": [
             "void",
@@ -363,7 +350,7 @@
           "duration_ms": 217617
         },
         {
-          "rank": 30,
+          "rank": 29,
           "name": "Move",
           "artists": [
             "Adam Port",
@@ -379,7 +366,7 @@
           "duration_ms": 177598
         },
         {
-          "rank": 31,
+          "rank": 30,
           "name": "Yally Zaalan",
           "artists": [
             "Mohamed Hamaki"
@@ -391,7 +378,7 @@
           "duration_ms": 292440
         },
         {
-          "rank": 32,
+          "rank": 31,
           "name": "WAZIRA / وزيرة",
           "artists": [
             "Saint Levant"
@@ -403,7 +390,7 @@
           "duration_ms": 164000
         },
         {
-          "rank": 33,
+          "rank": 32,
           "name": "Sure Thing",
           "artists": [
             "Montire",
@@ -416,7 +403,7 @@
           "duration_ms": 63204
         },
         {
-          "rank": 34,
+          "rank": 33,
           "name": "All i need",
           "artists": [
             "Wisp"
@@ -428,7 +415,7 @@
           "duration_ms": 110693
         },
         {
-          "rank": 35,
+          "rank": 34,
           "name": "極東の恋人",
           "artists": [
             "LAREINE"
@@ -440,7 +427,7 @@
           "duration_ms": 339546
         },
         {
-          "rank": 36,
+          "rank": 35,
           "name": "Is It Really You?",
           "artists": [
             "Loathe"
@@ -452,7 +439,7 @@
           "duration_ms": 287627
         },
         {
-          "rank": 37,
+          "rank": 36,
           "name": "RATHER LIE (with The Weeknd)",
           "artists": [
             "Playboi Carti",
@@ -465,7 +452,7 @@
           "duration_ms": 209680
         },
         {
-          "rank": 38,
+          "rank": 37,
           "name": "Boushret Kheir",
           "artists": [
             "Hussain Aljassmi"
@@ -477,7 +464,7 @@
           "duration_ms": 228076
         },
         {
-          "rank": 39,
+          "rank": 38,
           "name": "Mizerable",
           "artists": [
             "GACKT"
@@ -489,7 +476,7 @@
           "duration_ms": 296266
         },
         {
-          "rank": 40,
+          "rank": 39,
           "name": "Eiji",
           "artists": [
             "Shinichi Osawa Works"
@@ -499,6 +486,18 @@
           "uri": "spotify:track:7N2aXwJMrW54Lch4Urn3Ho",
           "url": "https://open.spotify.com/track/7N2aXwJMrW54Lch4Urn3Ho",
           "duration_ms": 201933
+        },
+        {
+          "rank": 40,
+          "name": "Kelma",
+          "artists": [
+            "Ramy Sabry"
+          ],
+          "album": "Ghammadt Einy",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e784e3cd98c9b356f70240dd",
+          "uri": "spotify:track:7pJ1Dgg2PS2LChBgGFJv7Z",
+          "url": "https://open.spotify.com/track/7pJ1Dgg2PS2LChBgGFJv7Z",
+          "duration_ms": 250320
         },
         {
           "rank": 41,
@@ -576,6 +575,18 @@
         },
         {
           "rank": 47,
+          "name": "Paradise",
+          "artists": [
+            "dentist"
+          ],
+          "album": "Paradise",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738c561e314c1fb78a3bc76966",
+          "uri": "spotify:track:2kKMxha1iB9SSosC7S3AXF",
+          "url": "https://open.spotify.com/track/2kKMxha1iB9SSosC7S3AXF",
+          "duration_ms": 123025
+        },
+        {
+          "rank": 48,
           "name": "اه يالندن",
           "artists": [
             "Adel Ebrahim"
@@ -587,7 +598,7 @@
           "duration_ms": 285101
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "Oppa Oppa",
           "artists": [
             "Haifa Wehbe"
@@ -599,7 +610,7 @@
           "duration_ms": 288783
         },
         {
-          "rank": 49,
+          "rank": 50,
           "name": "Ya Tabtab Wa Dallaa",
           "artists": [
             "Nancy Ajram"
@@ -609,18 +620,6 @@
           "uri": "spotify:track:5l4Lla3ntoJIkCud07XlYn",
           "url": "https://open.spotify.com/track/5l4Lla3ntoJIkCud07XlYn",
           "duration_ms": 262240
-        },
-        {
-          "rank": 50,
-          "name": "What Did I Miss?",
-          "artists": [
-            "Drake"
-          ],
-          "album": "ICEMAN",
-          "image": "https://i.scdn.co/image/ab67616d0000b273fe9d3ab9adb1d3b59835b81c",
-          "uri": "spotify:track:7oDbkGSI3IRzKmhrTiQdID",
-          "url": "https://open.spotify.com/track/7oDbkGSI3IRzKmhrTiQdID",
-          "duration_ms": 194324
         }
       ],
       "artists": [
@@ -738,6 +737,14 @@
         },
         {
           "rank": 15,
+          "name": "Future",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
+          "genres": [],
+          "uri": "spotify:artist:1RyvyyTE3xzB2ZywiAwp0i",
+          "url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+        },
+        {
+          "rank": 16,
           "name": "BUCK-TICK",
           "image": "https://i.scdn.co/image/ab6761610000e5ebbef14ae6a0b704cc4b533e7a",
           "genres": [],
@@ -745,7 +752,7 @@
           "url": "https://open.spotify.com/artist/2DiecQcRbDuSJuSPKtirrX"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Loathe",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc4e8bc66dcecb7e07a32871b",
           "genres": [],
@@ -753,7 +760,7 @@
           "url": "https://open.spotify.com/artist/4G9wSdX0klmoHfjm9i6DLd"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Deftones",
           "image": "https://i.scdn.co/image/ab6761610000e5ebe3ac5eb948e78d9285d1dbdb",
           "genres": [],
@@ -761,7 +768,7 @@
           "url": "https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Drake",
           "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
           "genres": [],
@@ -769,7 +776,7 @@
           "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "GACKT",
           "image": "https://i.scdn.co/image/ab6761610000e5eb67ef40a2e9b5360a0b8e3c89",
           "genres": [],
@@ -777,7 +784,7 @@
           "url": "https://open.spotify.com/artist/0MebO9MFNvedjUBsPGo0YN"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Kali Uchis",
           "image": "https://i.scdn.co/image/ab6761610000e5eb37cfef7964da2f1b983b0279",
           "genres": [],
@@ -785,7 +792,7 @@
           "url": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "keshi",
           "image": "https://i.scdn.co/image/ab6761610000e5eb2580b1c46bf383b2851bbd47",
           "genres": [],
@@ -793,7 +800,7 @@
           "url": "https://open.spotify.com/artist/3pc0bOVB5whxmD50W79wwO"
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Mohamed Hamaki",
           "image": "https://i.scdn.co/image/ab6761610000e5eb87edc3e745fcc116d078ddfa",
           "genres": [],
@@ -801,7 +808,7 @@
           "url": "https://open.spotify.com/artist/6bb9VI1PpPTEmdgcgjTppX"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Hussain Aljassmi",
           "image": "https://i.scdn.co/image/ab6761610000e5ebf2303e21ecffd0bd86fa3d73",
           "genres": [],
@@ -809,7 +816,7 @@
           "url": "https://open.spotify.com/artist/1TcEy92Hugt8o9STqUDz2D"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Michael Jackson",
           "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
           "genres": [],
@@ -817,7 +824,7 @@
           "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "gulu gulu",
           "image": "https://i.scdn.co/image/ab6761610000e5eb7e863631369aaddd8f72efea",
           "genres": [],
@@ -825,7 +832,7 @@
           "url": "https://open.spotify.com/artist/7IS31MnxPnYaDKlFRZ3pdt"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Pino",
           "image": "https://i.scdn.co/image/ab6761610000e5eb139386421e2917d2ea5a279d",
           "genres": [],
@@ -833,7 +840,7 @@
           "url": "https://open.spotify.com/artist/58DUKFTIbamsxqTHfoofpu"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "The Marías",
           "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
           "genres": [],
@@ -841,7 +848,7 @@
           "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Ariana Grande",
           "image": "https://i.scdn.co/image/ab6761610000e5eb68412f2d0177a9ebc265ff58",
           "genres": [],
@@ -849,7 +856,7 @@
           "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Avenoir",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc9e9b22d33c0ccb601b1c478",
           "genres": [],
@@ -857,20 +864,12 @@
           "url": "https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb"
         },
         {
-          "rank": 30,
+          "rank": 31,
           "name": "Fairuz",
           "image": "https://i.scdn.co/image/ab6761610000e5eb63b2323e94f912f0f7be4051",
           "genres": [],
           "uri": "spotify:artist:0dwFxqYkvZLSA6U6XfQcDV",
           "url": "https://open.spotify.com/artist/0dwFxqYkvZLSA6U6XfQcDV"
-        },
-        {
-          "rank": 31,
-          "name": "Kaya",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f25a166ed7ebcd049581f03e",
-          "genres": [],
-          "uri": "spotify:artist:2QIdg099yylM16gsKCTrsg",
-          "url": "https://open.spotify.com/artist/2QIdg099yylM16gsKCTrsg"
         },
         {
           "rank": 32,
@@ -1166,6 +1165,18 @@
         },
         {
           "rank": 24,
+          "name": "흩어진나날들",
+          "artists": [
+            "Kang Soo Jee"
+          ],
+          "album": "흩어진 나날들",
+          "image": "https://i.scdn.co/image/ab67616d0000b2735488c9c000bed54fcf0287ba",
+          "uri": "spotify:track:3IuA2jGGOgZCGwQBiLhRuP",
+          "url": "https://open.spotify.com/track/3IuA2jGGOgZCGwQBiLhRuP",
+          "duration_ms": 262126
+        },
+        {
+          "rank": 25,
           "name": "極東の恋人",
           "artists": [
             "LAREINE"
@@ -1177,7 +1188,7 @@
           "duration_ms": 339546
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Pourriture noble",
           "artists": [
             "Kaya"
@@ -1189,7 +1200,7 @@
           "duration_ms": 292031
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Pass The Nirvana",
           "artists": [
             "Pierce The Veil"
@@ -1201,7 +1212,7 @@
           "duration_ms": 197373
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Flor De Michoacán",
           "artists": [
             "Menny Flores"
@@ -1213,7 +1224,7 @@
           "duration_ms": 193853
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Change (In the House of Flies)",
           "artists": [
             "Deftones"
@@ -1225,7 +1236,7 @@
           "duration_ms": 299586
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Forever",
           "artists": [
             "keshi"
@@ -1237,7 +1248,7 @@
           "duration_ms": 171415
         },
         {
-          "rank": 30,
+          "rank": 31,
           "name": "Bulls In The Bronx",
           "artists": [
             "Pierce The Veil"
@@ -1249,7 +1260,7 @@
           "duration_ms": 267866
         },
         {
-          "rank": 31,
+          "rank": 32,
           "name": "Circles",
           "artists": [
             "Pierce The Veil"
@@ -1261,7 +1272,7 @@
           "duration_ms": 224306
         },
         {
-          "rank": 32,
+          "rank": 33,
           "name": "Toronto",
           "artists": [
             "Nandé",
@@ -1275,7 +1286,7 @@
           "duration_ms": 198888
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "Even When I’m Not With You",
           "artists": [
             "Pierce The Veil"
@@ -1287,7 +1298,7 @@
           "duration_ms": 174146
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "The Jaws Of Life",
           "artists": [
             "Pierce The Veil"
@@ -1299,7 +1310,7 @@
           "duration_ms": 222666
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "stingray",
           "artists": [
             "Rehash"
@@ -1311,7 +1322,7 @@
           "duration_ms": 184041
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "Padmé",
           "artists": [
             "Goldy"
@@ -1323,7 +1334,7 @@
           "duration_ms": 121109
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Morado",
           "artists": [
             "J Balvin"
@@ -1333,18 +1344,6 @@
           "uri": "spotify:track:35KmOEIUqAGn02t7n4qaIr",
           "url": "https://open.spotify.com/track/35KmOEIUqAGn02t7n4qaIr",
           "duration_ms": 200266
-        },
-        {
-          "rank": 38,
-          "name": "흩어진나날들",
-          "artists": [
-            "Kang Soo Jee"
-          ],
-          "album": "흩어진 나날들",
-          "image": "https://i.scdn.co/image/ab67616d0000b2735488c9c000bed54fcf0287ba",
-          "uri": "spotify:track:3IuA2jGGOgZCGwQBiLhRuP",
-          "url": "https://open.spotify.com/track/3IuA2jGGOgZCGwQBiLhRuP",
-          "duration_ms": 262126
         },
         {
           "rank": 39,
@@ -2621,14 +2620,6 @@
         },
         {
           "rank": 14,
-          "name": "LE SSERAFIM",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebb976b6defd4f7343c78d63c0",
-          "genres": [],
-          "uri": "spotify:artist:4SpbR6yFEvexJuaBpgAU5p",
-          "url": "https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p"
-        },
-        {
-          "rank": 15,
           "name": "Lana Del Rey",
           "image": "https://i.scdn.co/image/ab6761610000e5ebb99cacf8acd5378206767261",
           "genres": [],
@@ -2636,7 +2627,7 @@
           "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "TUL8TE",
           "image": "https://i.scdn.co/image/ab6761610000e5eb431d8a8aed8c9f4bae7f730a",
           "genres": [],
@@ -2644,12 +2635,20 @@
           "url": "https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Danny Ocean",
           "image": "https://i.scdn.co/image/ab6761610000e5eb6d11079e9ea4fd57b5df6c97",
           "genres": [],
           "uri": "spotify:artist:5H1nN1SzW0qNeUEZvuXjAj",
           "url": "https://open.spotify.com/artist/5H1nN1SzW0qNeUEZvuXjAj"
+        },
+        {
+          "rank": 17,
+          "name": "LE SSERAFIM",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebb976b6defd4f7343c78d63c0",
+          "genres": [],
+          "uri": "spotify:artist:4SpbR6yFEvexJuaBpgAU5p",
+          "url": "https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p"
         },
         {
           "rank": 18,

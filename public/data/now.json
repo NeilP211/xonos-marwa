@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-01T14:52:48.014Z",
+  "updated_at": "2026-12-03T17:04:08.622Z",
   "is_playing": false,
   "track": {
-    "name": "the perfect pair",
+    "name": "Too Much For Me - Extended",
     "artists": [
-      "beabadoobee"
+      "SELKER"
     ],
-    "album": "Beatopia",
-    "image": "https://i.scdn.co/image/ab67616d0000b273384d10f967c2b914de7e2713",
-    "uri": "spotify:track:41P6Tnd8KIHqON0QIydx6a"
+    "album": "Too Much For Me (Extended)",
+    "image": "https://i.scdn.co/image/ab67616d0000b2738b52fe40b894cb9af4697485",
+    "uri": "spotify:track:2p3JmvQfQWVnKzuPblxHL0"
   },
-  "played_at": "2026-12-01T03:28:38.102Z"
+  "played_at": "2026-12-02T17:55:01.968Z"
 }
