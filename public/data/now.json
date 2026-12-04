@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-04T09:31:39.295Z",
+  "updated_at": "2026-12-04T20:27:00.406Z",
   "is_playing": false,
   "track": {
-    "name": "2 MUCH $",
+    "name": "Party With The Boys",
     "artists": [
       "Don Toliver"
     ],
-    "album": "NITROUS",
-    "image": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-    "uri": "spotify:track:08WF1W7QWbLTJlECDXhRX4"
+    "album": "Party With The Boys",
+    "image": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+    "uri": "spotify:track:5d2Sj3lMKJFefwU26GInQu"
   },
-  "played_at": "2026-12-04T05:32:59.296Z"
+  "played_at": "2026-12-04T05:40:08.206Z"
 }
