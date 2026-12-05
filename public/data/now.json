@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-05T11:36:13.014Z",
+  "updated_at": "2026-12-05T19:59:47.291Z",
   "is_playing": false,
   "track": {
-    "name": "Al Hob Rajaei - From the Original TV Series Kabel Lel Kaser",
+    "name": "DO YOU LOVE ME? / سنيورة",
     "artists": [
-      "Marwan Khoury"
+      "Saint Levant",
+      "Fares Sokar"
     ],
-    "album": "Al Hob Rajaei (From the Original TV Series Kabel Lel Kaser)",
-    "image": "https://i.scdn.co/image/ab67616d0000b273f2c0e37b968c36dec72d9865",
-    "uri": "spotify:track:1TmC5ECbCbD1bCDNr3zngZ"
+    "album": "Love Letters / رسائل حب (Deluxe)",
+    "image": "https://i.scdn.co/image/ab67616d0000b2730d6839f150198f1c23fb40e6",
+    "uri": "spotify:track:4gR1Lpk0478t0M6wrft3y5"
   },
-  "played_at": "2026-12-05T06:23:31.828Z"
+  "played_at": "2026-12-05T08:16:47.178Z"
 }
